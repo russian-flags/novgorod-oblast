@@ -1,0 +1,297 @@
+{
+  "checkedOn": "2026-12-20",
+  "referenceIndex": {
+    "url": "https://ru.wikipedia.org/wiki/Города_Новгородской_области",
+    "revisionId": null
+  },
+  "flags": {
+    "borovichi": {
+      "city": "Боровичи",
+      "status": "svg",
+      "path": "assets/borovichi/index.svg",
+      "referenceMunicipality": "Флаг городского поселения города Боровичи Боровичского муниципального района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Borovichi_(Novgorod_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Borovichi_(Novgorod_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Borovichi_(Novgorod_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Flag_of_Borovichi_(Novgorod_oblast).png",
+        "originalSha256": "4195898568a3695b0a1ef845f38f664c979bc160644f808ba209d634c16c9aa3",
+        "localSha256": "d13932d544c5aa1132c202ada421e2774cbb74ecb729cf5401eedbac5e298ff2",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Боровичи",
+        "https://ru.wikipedia.org/wiki/Флаг_Боровичей?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Новгородской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/borovic.htm"
+      ],
+      "files": {
+        "imagegen.png": "fb79441d84ccb865e96bf550f0a051b1699858dfd64ebc6fa1834c6023dedc18",
+        "index.svg": "d13932d544c5aa1132c202ada421e2774cbb74ecb729cf5401eedbac5e298ff2"
+      }
+    },
+    "valday": {
+      "city": "Валдай",
+      "status": "svg",
+      "path": "assets/valday/index.svg",
+      "referenceMunicipality": "Флаг Валдайского городского поселения Валдайского муниципального района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Valday_(Novgorod_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Valday_(Novgorod_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Valday_(Novgorod_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Flag_of_Valday_(Novgorod_oblast).png",
+        "originalSha256": "aef9318b050bda515d9ac9103d54369ae1524a0b663fb6f28ad5c0acfb8e1771",
+        "localSha256": "190b65fa39b80ace3070915ab622c25b5c237aea19358b0887e4cb9eab746c12",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Валдай",
+        "https://ru.wikipedia.org/wiki/Флаг_Валдая?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Новгородской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/valdai.htm",
+        "http://www.heraldicum.ru/russia/texts/2025_valdai.doc",
+        "http://www.heraldicum.ru/russia/texts/2025_valdai1.doc"
+      ],
+      "files": {
+        "imagegen.png": "a58a09c22f39165633f1819c9d3baae67d8a97c8ce77b89ab6d107086813eede",
+        "index.svg": "190b65fa39b80ace3070915ab622c25b5c237aea19358b0887e4cb9eab746c12"
+      }
+    },
+    "veliky-novgorod": {
+      "city": "Великий Новгород",
+      "status": "svg",
+      "path": "assets/veliky-novgorod/index.svg",
+      "referenceMunicipality": "Флаг городского округа Великий Новгород",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Veliky_Novgorod.svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Veliky_Novgorod.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Veliky_Novgorod.svg",
+        "originalSha256": "16a115fa337a76ecdc7d36ea6667bcfe0d82de806f85f83e3d2833e872e2c42d",
+        "localSha256": "8c8e5bde7e3e95f30ef77d5356d2c884710ee77f6e996c420505be58c69be0d4",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Великий_Новгород",
+        "https://ru.wikipedia.org/wiki/Флаг_Великого_Новгорода",
+        "https://ru.wikipedia.org/wiki/Флаги_Новгородской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/novgrod.htm",
+        "https://velikij-novgorod-r49.gosweb.gosuslugi.ru/o-munitsipalnom-obrazovanii/simvolika/?cur_cc=8326"
+      ],
+      "files": {
+        "index.svg": "8c8e5bde7e3e95f30ef77d5356d2c884710ee77f6e996c420505be58c69be0d4"
+      }
+    },
+    "pestovo": {
+      "city": "Пестово",
+      "status": "svg",
+      "path": "assets/pestovo/index.svg",
+      "referenceMunicipality": "Флаг Пестовского городского поселения Пестовского муниципального района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Pestovo_(Novgorod_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Pestovo_(Novgorod_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Pestovo_(Novgorod_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Pestovo_(Novgorod_oblast).png",
+        "originalSha256": "827b4406aa55ad9d34bcf773990e251b692fb1ec36044d51f162d0e6eb3a6d75",
+        "localSha256": "bdf4ff92bfc927828a0e9ae6ee8ee433a3aa35cf4d0115162befdfb3d987fb1d",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Пестово",
+        "https://ru.wikipedia.org/wiki/Флаг_Пестово?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Новгородской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/pestovo.htm"
+      ],
+      "files": {
+        "imagegen.png": "5b98149c307b4e6d8190271bcd9be2c4cfab920288e2bb58875a66766ccce790",
+        "index.svg": "bdf4ff92bfc927828a0e9ae6ee8ee433a3aa35cf4d0115162befdfb3d987fb1d"
+      }
+    },
+    "soltsy": {
+      "city": "Сольцы",
+      "status": "svg",
+      "path": "assets/soltsy/index.svg",
+      "referenceMunicipality": "Флаг Солецкого городского поселения Солецкого муниципального района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Soltcy_(Novgorod_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Soltcy_(Novgorod_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Soltcy_(Novgorod_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Flag_of_Soltcy_(Novgorod_oblast).png",
+        "originalSha256": "ee7357bea215ab5de71e74dc8840a827d950513f49489100f4b9c661583da5bb",
+        "localSha256": "279f2681965e38e4889b6bcf4acb5cf4065e550454d59c4090ae36d01bef8086",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Сольцы",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Сольцов&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4487898&preloadparams[]=Флаг+Сольцов&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Новгородской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/solcy.htm"
+      ],
+      "files": {
+        "imagegen.png": "a2eeb78d9d8a91e6fb574e6e5361140e9d9861faac2b9bfb0b86df43e4934b70",
+        "index.svg": "279f2681965e38e4889b6bcf4acb5cf4065e550454d59c4090ae36d01bef8086"
+      }
+    },
+    "staraya-russa": {
+      "city": "Старая Русса",
+      "status": "svg",
+      "path": "assets/staraya-russa/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Старая Русса Старорусского муниципального района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Staraya_Russa_(Novgorod_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Staraya_Russa_(Novgorod_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Staraya_Russa_(Novgorod_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Flag_of_Staraya_Russa_(Novgorod_oblast).png",
+        "originalSha256": "7a63d4faf8d6f27a187016966aa57418ca18bc50b19531c80f2b840477d92cb9",
+        "localSha256": "fd0037f75b1076ccf5c2c20c121aeb293ab3ae6c048c0954b773c430f6229526",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Старая_Русса",
+        "https://ru.wikipedia.org/wiki/Флаг_Старой_Руссы?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Новгородской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/st_russa.htm"
+      ],
+      "files": {
+        "imagegen.png": "b34d8932adec4064aed49859b5f46ce001e138f2725221b1289fac8f3cff8ceb",
+        "index.svg": "fd0037f75b1076ccf5c2c20c121aeb293ab3ae6c048c0954b773c430f6229526"
+      }
+    },
+    "kholm": {
+      "city": "Холм",
+      "status": "svg",
+      "path": "assets/kholm/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования · Холм",
+      "note": "Флаг муниципального образования по данным Вексиллографии.",
+      "reference": {
+        "fileTitle": "holm11.jpg",
+        "pageUrl": "https://www.vexillographia.ru/russia/subjects/towns/holm.htm",
+        "mediaType": "image/jpeg"
+      },
+      "source": {
+        "fileTitle": "holm11.jpg",
+        "url": "https://www.vexillographia.ru/russia/subjects/towns/images/holm11.jpg",
+        "originalSha256": "3bbe4be00c15845e5ea2c87566db9e6aabc20542c94e8a11d502158f0e5cfd91",
+        "localSha256": "7aa526a77bb15743a383217e1648ae24f07850d6a6a16e387ae10a28113d83d9",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Холм_(город)",
+        "https://ru.wikipedia.org/wiki/Флаги_Новгородской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/holm.htm"
+      ],
+      "files": {
+        "imagegen.png": "f86caf8cd063ac97443410f558fc4c188d9bd96987544d18a1ca402c37896c54",
+        "index.svg": "7aa526a77bb15743a383217e1648ae24f07850d6a6a16e387ae10a28113d83d9"
+      }
+    },
+    "chudovo": {
+      "city": "Чудово",
+      "status": "svg",
+      "path": "assets/chudovo/index.svg",
+      "referenceMunicipality": "Флаг Чудовского муниципального района",
+      "note": "По региональному перечню флагов городов и муниципальных образований.",
+      "reference": {
+        "fileTitle": "Flag_of_Chudovsky_district.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Chudovsky_district.png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Chudovsky_district.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_Chudovsky_district.png",
+        "originalSha256": "0bd4bf46e94713e56ec4e69e734551044e696ed319ca25bb7732944826f7bc6e",
+        "localSha256": "b480fe3a3a6ee59f1a24399f22b000cbc26d433a47295c97872416e646feb273",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Чудово",
+        "https://ru.wikipedia.org/wiki/Флаги_Новгородской_области",
+        "https://www.vexillographia.ru/russia/subjects/novgorod.htm"
+      ],
+      "files": {
+        "imagegen.png": "8a532058aee8be46fd0eed5df1f9652bd7271c9f6d3f3318375148d5def9343b",
+        "index.svg": "b480fe3a3a6ee59f1a24399f22b000cbc26d433a47295c97872416e646feb273"
+      }
+    }
+  },
+  "excluded": {
+    "malaya-vishera": {
+      "city": "Малая Вишера",
+      "reason": "Не удалось подтвердить отдельный флаг города по проверенным источникам.",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/Малая_Вишера",
+        "https://www.vexillographia.ru/russia/subjects/novgorod.htm"
+      ]
+    },
+    "okulovka": {
+      "city": "Окуловка",
+      "reason": "Не удалось подтвердить отдельный флаг города по проверенным источникам.",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/Окуловка",
+        "https://www.vexillographia.ru/russia/subjects/novgorod.htm"
+      ]
+    }
+  }
+}
