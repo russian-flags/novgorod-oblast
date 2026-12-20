@@ -145,18 +145,18 @@
       "city": "Сольцы",
       "status": "svg",
       "path": "assets/soltsy/index.svg",
-      "referenceMunicipality": "Флаг Солецкого городского поселения Солецкого муниципального района",
-      "note": "",
+      "referenceMunicipality": "Флаг Солецкого муниципального округа",
+      "note": "Основное изображение относится к муниципальному образованию. В alternative.svg сохранён прежний вариант из статьи о городе. Решение от 25.05.2022 № 279.",
       "reference": {
-        "fileTitle": "Flag_of_Soltcy_(Novgorod_oblast).png",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Soltcy_(Novgorod_oblast).png",
+        "fileTitle": "Flag_of_Soletsky_rayon.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Soletsky_rayon.png",
         "mediaType": "image/png"
       },
       "source": {
-        "fileTitle": "Flag_of_Soltcy_(Novgorod_oblast).png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Flag_of_Soltcy_(Novgorod_oblast).png",
-        "originalSha256": "ee7357bea215ab5de71e74dc8840a827d950513f49489100f4b9c661583da5bb",
-        "localSha256": "279f2681965e38e4889b6bcf4acb5cf4065e550454d59c4090ae36d01bef8086",
+        "fileTitle": "Flag_of_Soletsky_rayon.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Flag_of_Soletsky_rayon.png",
+        "originalSha256": "50fb706d12ecee1d45a368f5ae301aad6cf3e1bd4ce79a69a59cbf5d71e8a864",
+        "localSha256": "b62c92464fa24da69a1ac4de11306df87b0c6b6f9c8b63c17241c6f6bad7f55a",
         "transformations": [
           "ImageGen reference",
           "PNG",
@@ -171,8 +171,31 @@
         "https://www.vexillographia.ru/russia/subjects/towns/solcy.htm"
       ],
       "files": {
-        "imagegen.png": "a2eeb78d9d8a91e6fb574e6e5361140e9d9861faac2b9bfb0b86df43e4934b70",
-        "index.svg": "279f2681965e38e4889b6bcf4acb5cf4065e550454d59c4090ae36d01bef8086"
+        "alternative.imagegen.png": "a2eeb78d9d8a91e6fb574e6e5361140e9d9861faac2b9bfb0b86df43e4934b70",
+        "alternative.svg": "279f2681965e38e4889b6bcf4acb5cf4065e550454d59c4090ae36d01bef8086",
+        "imagegen.png": "75562c8add938dfc4f13e3f114e01ed8e7be8e72ee60784aab7c02e86dfb42ff",
+        "index.svg": "b62c92464fa24da69a1ac4de11306df87b0c6b6f9c8b63c17241c6f6bad7f55a"
+      },
+      "alternative": {
+        "reference": {
+          "fileTitle": "Flag_of_Soltcy_(Novgorod_oblast).png",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Soltcy_(Novgorod_oblast).png",
+          "mediaType": "image/png"
+        },
+        "source": {
+          "fileTitle": "Flag_of_Soltcy_(Novgorod_oblast).png",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Flag_of_Soltcy_(Novgorod_oblast).png",
+          "originalSha256": "ee7357bea215ab5de71e74dc8840a827d950513f49489100f4b9c661583da5bb",
+          "localSha256": "279f2681965e38e4889b6bcf4acb5cf4065e550454d59c4090ae36d01bef8086",
+          "transformations": [
+            "ImageGen reference",
+            "PNG",
+            "Potrace Bézier paths",
+            "SVGO multipass"
+          ]
+        },
+        "path": "assets/soltsy/alternative.svg",
+        "label": "Флаг Солецкого городского поселения Солецкого муниципального района"
       }
     },
     "staraya-russa": {
