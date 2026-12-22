@@ -6,15 +6,15 @@ ESM-коллекция SVG-флагов городов Новгородской 
 
 [Список городов Новгородской области](https://ru.wikipedia.org/wiki/Города_Новгородской_области) содержит 10 записей. В пакет включено флагов — 8. Посёлки и сёла исключены.
 
-Для части городов указан флаг округа или района. Статус и источники приведены в [реестре](assets/sources.json). Реконструкции могут отличаться от оригиналов в деталях.
+Для части городов указан флаг округа или района. Реконструкции могут отличаться от оригиналов в деталях.
 
 Файлы находятся в `assets/<slug>/index.svg`; при сборке их копии попадают в `dist/flags/<slug>.svg`.
 
 ## Состав коллекции
 
-Данные о муниципальном образовании и ссылки на исходные изображения приведены для каждого флага. Не включены города Малая Вишера, Окуловка.
+Не включены города Малая Вишера, Окуловка.
 
-Итоговые флаги хранятся в `assets/<slug>/index.svg`. Ссылки на источники и этапы обработки указаны в [реестре](assets/sources.json).
+Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
 Для следующих городов показаны флаги муниципальных образований — Сольцы. Прежние варианты доступны в файлах `assets/<slug>/alternative.svg`. Они не входят в API пакета.
 
@@ -22,14 +22,14 @@ ESM-коллекция SVG-флагов городов Новгородской 
 
 | Город | Флаг | slug |
 | --- | --- | --- |
-| Боровичи | <img src="./assets/borovichi/index.svg" width="120" alt="Боровичи"> | `borovichi` |
-| Валдай | <img src="./assets/valday/index.svg" width="120" alt="Валдай"> | `valday` |
-| Великий Новгород | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Великий Новгород"> | `veliky-novgorod` |
-| Пестово | <img src="./assets/pestovo/index.svg" width="120" alt="Пестово"> | `pestovo` |
-| Сольцы | <img src="./assets/soltsy/index.svg" width="120" alt="Сольцы"> | `soltsy` |
-| Старая Русса | <img src="./assets/staraya-russa/index.svg" width="120" alt="Старая Русса"> | `staraya-russa` |
-| Холм | <img src="./assets/kholm/index.svg" width="120" alt="Холм"> | `kholm` |
-| Чудово | <img src="./assets/chudovo/index.svg" width="120" alt="Чудово"> | `chudovo` |
+| [Боровичи](<https://commons.wikimedia.org/wiki/File:Flag_of_Borovichi_(Novgorod_oblast).png>) | <img src="./assets/borovichi/index.svg" width="120" alt="Боровичи"> | `borovichi` |
+| [Валдай](<https://commons.wikimedia.org/wiki/File:Flag_of_Valday_(Novgorod_oblast).png>) | <img src="./assets/valday/index.svg" width="120" alt="Валдай"> | `valday` |
+| [Великий Новгород](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Великий Новгород"> | `veliky-novgorod` |
+| [Пестово](<https://commons.wikimedia.org/wiki/File:Flag_of_Pestovo_(Novgorod_oblast).png>) | <img src="./assets/pestovo/index.svg" width="120" alt="Пестово"> | `pestovo` |
+| [Сольцы](<https://commons.wikimedia.org/wiki/File:Flag_of_Soletsky_rayon.png>) | <img src="./assets/soltsy/index.svg" width="120" alt="Сольцы"> | `soltsy` |
+| [Старая Русса](<https://commons.wikimedia.org/wiki/File:Flag_of_Staraya_Russa_(Novgorod_oblast).png>) | <img src="./assets/staraya-russa/index.svg" width="120" alt="Старая Русса"> | `staraya-russa` |
+| [Холм](<https://www.vexillographia.ru/russia/subjects/towns/holm.htm>) | <img src="./assets/kholm/index.svg" width="120" alt="Холм"> | `kholm` |
+| [Чудово](<https://commons.wikimedia.org/wiki/File:Flag_of_Chudovsky_district.png>) | <img src="./assets/chudovo/index.svg" width="120" alt="Чудово"> | `chudovo` |
 
 ## Возможности
 
@@ -64,6 +64,7 @@ console.log(settlements[0]);
 //   "code": "BOROVICHI",
 //   "nameRu": "Боровичи",
 //   "nameEn": "Borovichi",
+//   "flagAlt": "Флаг городского поселения города Боровичи Боровичского муниципального района",
 //   "aliases": []
 // }
 
@@ -157,7 +158,7 @@ button.addEventListener("pointerenter", () => {
 
 | Экспорт | Описание |
 | --- | --- |
-| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Массив всех доступных slug. |
 | `normalizeSettlementInput(input)` | Нормализует пользовательский ввод перед поиском. |
 | `resolveSettlementSlug(input)` | Возвращает slug по slug, коду, названию или alias. |

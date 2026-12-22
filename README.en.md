@@ -6,15 +6,15 @@ Native ESM collection of SVG city flags and city metadata for Novgorod Oblast, R
 
 The [city list](https://ru.wikipedia.org/wiki/Города_Новгородской_области) contains 10 cities. The package includes 8 flags. Townships and villages are excluded.
 
-Some entries represent the surrounding municipality. See the [source records](assets/sources.json) for scope and provenance. Reconstructions may differ in detail.
+Some entries represent the surrounding municipality. Reconstructions may differ in detail.
 
 Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flags/<slug>.svg`.
 
 ## Coverage
 
-See the source file for municipal attribution and original image links. No flag is bundled for Malaya Vishera, Okulovka.
+No flag is bundled for Malaya Vishera, Okulovka.
 
-Each flag lives at `assets/<slug>/index.svg`. The [source records](assets/sources.json) include source URLs and processing steps.
+The city names in the preview link to the flag sources. The default image descriptions (`flagAlt`) are in [`src/settlements.ts`](./src/settlements.ts).
 
 Municipal flags are shown for Soltsy. Earlier designs are preserved in `assets/<slug>/alternative.svg` and are excluded from the package API.
 
@@ -22,14 +22,14 @@ Municipal flags are shown for Soltsy. Earlier designs are preserved in `assets/<
 
 | City | Flag | slug |
 | --- | --- | --- |
-| Borovichi | <img src="./assets/borovichi/index.svg" width="120" alt="Borovichi"> | `borovichi` |
-| Valday | <img src="./assets/valday/index.svg" width="120" alt="Valday"> | `valday` |
-| Veliky Novgorod | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Veliky Novgorod"> | `veliky-novgorod` |
-| Pestovo | <img src="./assets/pestovo/index.svg" width="120" alt="Pestovo"> | `pestovo` |
-| Soltsy | <img src="./assets/soltsy/index.svg" width="120" alt="Soltsy"> | `soltsy` |
-| Staraya Russa | <img src="./assets/staraya-russa/index.svg" width="120" alt="Staraya Russa"> | `staraya-russa` |
-| Kholm | <img src="./assets/kholm/index.svg" width="120" alt="Kholm"> | `kholm` |
-| Chudovo | <img src="./assets/chudovo/index.svg" width="120" alt="Chudovo"> | `chudovo` |
+| [Borovichi](<https://commons.wikimedia.org/wiki/File:Flag_of_Borovichi_(Novgorod_oblast).png>) | <img src="./assets/borovichi/index.svg" width="120" alt="Borovichi"> | `borovichi` |
+| [Valday](<https://commons.wikimedia.org/wiki/File:Flag_of_Valday_(Novgorod_oblast).png>) | <img src="./assets/valday/index.svg" width="120" alt="Valday"> | `valday` |
+| [Veliky Novgorod](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Veliky Novgorod"> | `veliky-novgorod` |
+| [Pestovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Pestovo_(Novgorod_oblast).png>) | <img src="./assets/pestovo/index.svg" width="120" alt="Pestovo"> | `pestovo` |
+| [Soltsy](<https://commons.wikimedia.org/wiki/File:Flag_of_Soletsky_rayon.png>) | <img src="./assets/soltsy/index.svg" width="120" alt="Soltsy"> | `soltsy` |
+| [Staraya Russa](<https://commons.wikimedia.org/wiki/File:Flag_of_Staraya_Russa_(Novgorod_oblast).png>) | <img src="./assets/staraya-russa/index.svg" width="120" alt="Staraya Russa"> | `staraya-russa` |
+| [Kholm](<https://www.vexillographia.ru/russia/subjects/towns/holm.htm>) | <img src="./assets/kholm/index.svg" width="120" alt="Kholm"> | `kholm` |
+| [Chudovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Chudovsky_district.png>) | <img src="./assets/chudovo/index.svg" width="120" alt="Chudovo"> | `chudovo` |
 
 ## Features
 
@@ -64,6 +64,7 @@ console.log(settlements[0]);
 //   "code": "BOROVICHI",
 //   "nameRu": "Боровичи",
 //   "nameEn": "Borovichi",
+//   "flagAlt": "Флаг городского поселения города Боровичи Боровичского муниципального района",
 //   "aliases": []
 // }
 
@@ -157,7 +158,7 @@ Unknown values are ignored and do not throw.
 
 | Export | Description |
 | --- | --- |
-| `settlements` | Metadata array `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Metadata array `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Array of all available slugs. |
 | `normalizeSettlementInput(input)` | Normalizes user input before lookup. |
 | `resolveSettlementSlug(input)` | Returns a slug by slug, code, name, or alias. |
