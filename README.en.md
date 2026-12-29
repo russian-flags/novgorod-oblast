@@ -20,16 +20,16 @@ Municipal flags are shown for Soltsy. Earlier designs are preserved in `assets/<
 
 ## Preview
 
-| City | Flag | slug |
-| --- | --- | --- |
-| [Borovichi](<https://commons.wikimedia.org/wiki/File:Flag_of_Borovichi_(Novgorod_oblast).png>) | <img src="./assets/borovichi/index.svg" width="120" alt="Borovichi"> | `borovichi` |
-| [Valday](<https://commons.wikimedia.org/wiki/File:Flag_of_Valday_(Novgorod_oblast).png>) | <img src="./assets/valday/index.svg" width="120" alt="Valday"> | `valday` |
-| [Veliky Novgorod](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Veliky Novgorod"> | `veliky-novgorod` |
-| [Pestovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Pestovo_(Novgorod_oblast).png>) | <img src="./assets/pestovo/index.svg" width="120" alt="Pestovo"> | `pestovo` |
-| [Soltsy](<https://commons.wikimedia.org/wiki/File:Flag_of_Soletsky_rayon.png>) | <img src="./assets/soltsy/index.svg" width="120" alt="Soltsy"> | `soltsy` |
-| [Staraya Russa](<https://commons.wikimedia.org/wiki/File:Flag_of_Staraya_Russa_(Novgorod_oblast).png>) | <img src="./assets/staraya-russa/index.svg" width="120" alt="Staraya Russa"> | `staraya-russa` |
-| [Kholm](<https://www.vexillographia.ru/russia/subjects/towns/holm.htm>) | <img src="./assets/kholm/index.svg" width="120" alt="Kholm"> | `kholm` |
-| [Chudovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Chudovsky_district.png>) | <img src="./assets/chudovo/index.svg" width="120" alt="Chudovo"> | `chudovo` |
+| City | Flag | Size | slug |
+| --- | --- | ---: | --- |
+| [Borovichi](<https://commons.wikimedia.org/wiki/File:Flag_of_Borovichi_(Novgorod_oblast).png>) | <img src="./assets/borovichi/index.svg" width="120" alt="Borovichi"> | 16.20 KB | `borovichi` |
+| [Valday](<https://commons.wikimedia.org/wiki/File:Flag_of_Valday_(Novgorod_oblast).png>) | <img src="./assets/valday/index.svg" width="120" alt="Valday"> | 28.28 KB | `valday` |
+| [Veliky Novgorod](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Veliky Novgorod"> | 28.60 KB | `veliky-novgorod` |
+| [Pestovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Pestovo_(Novgorod_oblast).png>) | <img src="./assets/pestovo/index.svg" width="120" alt="Pestovo"> | 8.58 KB | `pestovo` |
+| [Soltsy](<https://commons.wikimedia.org/wiki/File:Flag_of_Soletsky_rayon.png>) | <img src="./assets/soltsy/index.svg" width="120" alt="Soltsy"> | 24.40 KB | `soltsy` |
+| [Staraya Russa](<https://commons.wikimedia.org/wiki/File:Flag_of_Staraya_Russa_(Novgorod_oblast).png>) | <img src="./assets/staraya-russa/index.svg" width="120" alt="Staraya Russa"> | 29.71 KB | `staraya-russa` |
+| [Kholm](<https://www.vexillographia.ru/russia/subjects/towns/holm.htm>) | <img src="./assets/kholm/index.svg" width="120" alt="Kholm"> | 167.08 KB | `kholm` |
+| [Chudovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Chudovsky_district.png>) | <img src="./assets/chudovo/index.svg" width="120" alt="Chudovo"> | 4.53 KB | `chudovo` |
 
 ## Features
 
