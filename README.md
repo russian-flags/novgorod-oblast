@@ -20,13 +20,13 @@ ESM-коллекция SVG-флагов городов Новгородской 
 
 ## Превью
 
-Восемь SVG-файлов занимают **70,71 КБ** (70 708 байт).
+Восемь SVG-файлов занимают **66,87 КБ** (66 867 байт).
 
 | Город | Флаг | slug | Размер SVG |
 | --- | --- | --- | ---: |
 | [Боровичи](<https://commons.wikimedia.org/wiki/File:Flag_of_Borovichi_(Novgorod_oblast).png>) | <img src="./assets/borovichi/index.svg" width="120" alt="Боровичи"> | `borovichi` | 2,97 КБ |
 | [Валдай](<https://commons.wikimedia.org/wiki/File:Flag_of_Valday_(Novgorod_oblast).png>) | <img src="./assets/valday/index.svg" width="120" alt="Валдай"> | `valday` | 5,13 КБ |
-| [Великий Новгород](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Великий Новгород"> | `veliky-novgorod` | 30,70 КБ |
+| [Великий Новгород](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Великий Новгород"> | `veliky-novgorod` | 26,86 КБ |
 | [Пестово](<https://commons.wikimedia.org/wiki/File:Flag_of_Pestovo_(Novgorod_oblast).png>) | <img src="./assets/pestovo/index.svg" width="120" alt="Пестово"> | `pestovo` | 5,29 КБ |
 | [Сольцы](<https://commons.wikimedia.org/wiki/File:Flag_of_Soletsky_rayon.png>) | <img src="./assets/soltsy/index.svg" width="120" alt="Сольцы"> | `soltsy` | 8,06 КБ |
 | [Старая Русса](<https://commons.wikimedia.org/wiki/File:Flag_of_Staraya_Russa_(Novgorod_oblast).png>) | <img src="./assets/staraya-russa/index.svg" width="120" alt="Старая Русса"> | `staraya-russa` | 6,94 КБ |

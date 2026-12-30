@@ -20,13 +20,13 @@ The Soltsy entry uses the flag of Soletsky Municipal Okrug. The Chudovo entry us
 
 ## Preview
 
-The eight SVG files total **70.71 kB** (70,708 bytes).
+The eight SVG files total **66.87 kB** (66,867 bytes).
 
 | City | Flag | slug | SVG size |
 | --- | --- | --- | ---: |
 | [Borovichi](<https://commons.wikimedia.org/wiki/File:Flag_of_Borovichi_(Novgorod_oblast).png>) | <img src="./assets/borovichi/index.svg" width="120" alt="Borovichi"> | `borovichi` | 2.97 kB |
 | [Valday](<https://commons.wikimedia.org/wiki/File:Flag_of_Valday_(Novgorod_oblast).png>) | <img src="./assets/valday/index.svg" width="120" alt="Valday"> | `valday` | 5.13 kB |
-| [Veliky Novgorod](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Veliky Novgorod"> | `veliky-novgorod` | 30.70 kB |
+| [Veliky Novgorod](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Veliky Novgorod"> | `veliky-novgorod` | 26.86 kB |
 | [Pestovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Pestovo_(Novgorod_oblast).png>) | <img src="./assets/pestovo/index.svg" width="120" alt="Pestovo"> | `pestovo` | 5.29 kB |
 | [Soltsy](<https://commons.wikimedia.org/wiki/File:Flag_of_Soletsky_rayon.png>) | <img src="./assets/soltsy/index.svg" width="120" alt="Soltsy"> | `soltsy` | 8.06 kB |
 | [Staraya Russa](<https://commons.wikimedia.org/wiki/File:Flag_of_Staraya_Russa_(Novgorod_oblast).png>) | <img src="./assets/staraya-russa/index.svg" width="120" alt="Staraya Russa"> | `staraya-russa` | 6.94 kB |
