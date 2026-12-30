@@ -16,20 +16,22 @@ ESM-коллекция SVG-флагов городов Новгородской 
 
 Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
-Для следующих городов показаны флаги муниципальных образований — Сольцы. Прежние варианты доступны в файлах `assets/<slug>/alternative.svg`. Они не входят в API пакета.
+Для Солец показан флаг Солецкого муниципального округа, для Чудова — флаг Чудовского муниципального района.
 
 ## Превью
 
-| Город | Флаг | Размер | slug |
-| --- | --- | ---: | --- |
-| [Боровичи](<https://commons.wikimedia.org/wiki/File:Flag_of_Borovichi_(Novgorod_oblast).png>) | <img src="./assets/borovichi/index.svg" width="120" alt="Боровичи"> | 16,20 Кбайт | `borovichi` |
-| [Валдай](<https://commons.wikimedia.org/wiki/File:Flag_of_Valday_(Novgorod_oblast).png>) | <img src="./assets/valday/index.svg" width="120" alt="Валдай"> | 28,28 Кбайт | `valday` |
-| [Великий Новгород](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Великий Новгород"> | 28,60 Кбайт | `veliky-novgorod` |
-| [Пестово](<https://commons.wikimedia.org/wiki/File:Flag_of_Pestovo_(Novgorod_oblast).png>) | <img src="./assets/pestovo/index.svg" width="120" alt="Пестово"> | 8,58 Кбайт | `pestovo` |
-| [Сольцы](<https://commons.wikimedia.org/wiki/File:Flag_of_Soletsky_rayon.png>) | <img src="./assets/soltsy/index.svg" width="120" alt="Сольцы"> | 24,40 Кбайт | `soltsy` |
-| [Старая Русса](<https://commons.wikimedia.org/wiki/File:Flag_of_Staraya_Russa_(Novgorod_oblast).png>) | <img src="./assets/staraya-russa/index.svg" width="120" alt="Старая Русса"> | 29,71 Кбайт | `staraya-russa` |
-| [Холм](<https://www.vexillographia.ru/russia/subjects/towns/holm.htm>) | <img src="./assets/kholm/index.svg" width="120" alt="Холм"> | 167,08 Кбайт | `kholm` |
-| [Чудово](<https://commons.wikimedia.org/wiki/File:Flag_of_Chudovsky_district.png>) | <img src="./assets/chudovo/index.svg" width="120" alt="Чудово"> | 4,53 Кбайт | `chudovo` |
+Восемь SVG-файлов занимают **70,71 КБ** (70 708 байт).
+
+| Город | Флаг | slug | Размер SVG |
+| --- | --- | --- | ---: |
+| [Боровичи](<https://commons.wikimedia.org/wiki/File:Flag_of_Borovichi_(Novgorod_oblast).png>) | <img src="./assets/borovichi/index.svg" width="120" alt="Боровичи"> | `borovichi` | 2,97 КБ |
+| [Валдай](<https://commons.wikimedia.org/wiki/File:Flag_of_Valday_(Novgorod_oblast).png>) | <img src="./assets/valday/index.svg" width="120" alt="Валдай"> | `valday` | 5,13 КБ |
+| [Великий Новгород](<https://commons.wikimedia.org/wiki/File:Flag_of_Veliky_Novgorod.svg>) | <img src="./assets/veliky-novgorod/index.svg" width="120" alt="Великий Новгород"> | `veliky-novgorod` | 30,70 КБ |
+| [Пестово](<https://commons.wikimedia.org/wiki/File:Flag_of_Pestovo_(Novgorod_oblast).png>) | <img src="./assets/pestovo/index.svg" width="120" alt="Пестово"> | `pestovo` | 5,29 КБ |
+| [Сольцы](<https://commons.wikimedia.org/wiki/File:Flag_of_Soletsky_rayon.png>) | <img src="./assets/soltsy/index.svg" width="120" alt="Сольцы"> | `soltsy` | 8,06 КБ |
+| [Старая Русса](<https://commons.wikimedia.org/wiki/File:Flag_of_Staraya_Russa_(Novgorod_oblast).png>) | <img src="./assets/staraya-russa/index.svg" width="120" alt="Старая Русса"> | `staraya-russa` | 6,94 КБ |
+| [Холм](<https://www.vexillographia.ru/russia/subjects/towns/holm.htm>) | <img src="./assets/kholm/index.svg" width="120" alt="Холм"> | `kholm` | 10,36 КБ |
+| [Чудово](<https://commons.wikimedia.org/wiki/File:Flag_of_Chudovsky_district.png>) | <img src="./assets/chudovo/index.svg" width="120" alt="Чудово"> | `chudovo` | 1,26 КБ |
 
 ## Возможности
 
